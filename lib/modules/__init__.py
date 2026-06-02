@@ -86,6 +86,7 @@ def all_modules() -> dict[str, Callable[[Path, Path], Module]]:
     from lib.modules.alterinstaller import AlterInstallerModule
     from lib.modules.bcr import BCRModule
     from lib.modules.custota import CustotaModule
+    from lib.modules.hail import HailModule
     from lib.modules.msd import MSDModule
     from lib.modules.oemunlockonboot import OEMUnlockOnBootModule
 
@@ -93,6 +94,7 @@ def all_modules() -> dict[str, Callable[[Path, Path], Module]]:
         'alterinstaller': AlterInstallerModule,
         'bcr': BCRModule,
         'custota': CustotaModule,
+        'hail': HailModule,
         'msd': MSDModule,
         'oemunlockonboot': OEMUnlockOnBootModule,
     }

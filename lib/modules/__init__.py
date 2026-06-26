@@ -84,6 +84,7 @@ class Module(ABC):
 
 def all_modules() -> dict[str, Callable[[Path, Path], Module]]:
     from lib.modules.alterinstaller import AlterInstallerModule
+    from lib.modules.appmanager import AppManagerModule
     from lib.modules.bcr import BCRModule
     from lib.modules.custota import CustotaModule
     from lib.modules.hail import HailModule
@@ -92,6 +93,7 @@ def all_modules() -> dict[str, Callable[[Path, Path], Module]]:
 
     return {
         'alterinstaller': AlterInstallerModule,
+        'appmanager': AppManagerModule,
         'bcr': BCRModule,
         'custota': CustotaModule,
         'hail': HailModule,
